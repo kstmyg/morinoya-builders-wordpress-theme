@@ -1,0 +1,41 @@
+.page-contact .page-hero {
+  --page-hero-image: url("../img/page-5/header-page5.jpg");
+  min-height: 300px;
+  padding-top: 118px;
+  padding-bottom: 48px;
+}
+
+.page-contact .page-hero h1 {
+  font-size: clamp(34px, 4.8vw, 58px);
+}
+
+.page-contact .contact-copy h2 {
+  font-size: clamp(34px, 3vw, 48px);
+  white-space: nowrap;
+}
+
+.page-contact .contact-heading-part {
+  white-space: nowrap;
+}
+
+@media (max-width: 720px) {
+  .page-contact .contact-copy h2 {
+    white-space: normal;
+  }
+
+  .page-contact .page-hero {
+    min-height: 250px;
+    padding-top: 96px;
+    padding-bottom: 36px;
+  }
+
+  .page-contact .page-hero h1 {
+    font-size: clamp(30px, 9vw, 40px);
+  }
+}
+
+@media (max-width: 480px) {
+  .page-contact .page-hero {
+    min-height: 230px;
+  }
+}
